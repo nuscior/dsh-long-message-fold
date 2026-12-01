@@ -22,7 +22,7 @@ DSH 0.2.2-rc.1 及以上。
 - **手动**：在 profile 目录执行
 
   ```sh
-  dsh plugin --profile <profile> add github:nusclor/dsh-long-message-fold
+  dsh plugin --profile <profile> add github:nuscior/dsh-long-message-fold
   ```
 
 装完在 **插件 → 已安装** 里确认出现「长消息折叠」，然后开新会话生效。
@@ -64,4 +64,4 @@ Display only — the model still receives the whole message, and nothing about t
 - Client-only: no Node dependencies, no build step, no network access.
 - Verified on DSH `0.2.2-rc.5`; `engines.dsh` is `>=0.2.2-rc.1`.
 
-Install from the plugin market, from an index source, or with `dsh plugin --profile <profile> add github:nusclor/dsh-long-message-fold`.
+Install from the plugin market, from an index source, or with `dsh plugin --profile <profile> add github:nuscior/dsh-long-message-fold`.
