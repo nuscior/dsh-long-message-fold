@@ -4,14 +4,14 @@
   "description": "Fold long user messages in DeepSeek Harness chat to a fixed height, with a chevron to expand. Display only: the model still receives the full text.",
   "type": "module",
   "license": "MIT",
-  "author": "nusclor <nusclor@users.noreply.github.com>",
-  "homepage": "https://github.com/nusclor/dsh-long-message-fold#readme",
+  "author": "nuscior <nuscior@users.noreply.github.com>",
+  "homepage": "https://github.com/nuscior/dsh-long-message-fold#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nusclor/dsh-long-message-fold.git"
+    "url": "git+https://github.com/nuscior/dsh-long-message-fold.git"
   },
   "bugs": {
-    "url": "https://github.com/nusclor/dsh-long-message-fold/issues"
+    "url": "https://github.com/nuscior/dsh-long-message-fold/issues"
   },
   "keywords": [
     "dsh",
