@@ -1,0 +1,4 @@
+# Host half is empty (index.js); the Client module owns the rendering.
+- insert:
+    - id: long-message-fold
+      name: 'dsh-long-message-fold'
