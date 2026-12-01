@@ -1,0 +1,58 @@
+{
+  "name": "dsh-long-message-fold",
+  "version": "1.0.0",
+  "description": "Fold long user messages in DeepSeek Harness chat to a fixed height, with a chevron to expand. Display only: the model still receives the full text.",
+  "type": "module",
+  "license": "MIT",
+  "author": "nusclor <nusclor@users.noreply.github.com>",
+  "homepage": "https://github.com/nusclor/dsh-long-message-fold#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nusclor/dsh-long-message-fold.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nusclor/dsh-long-message-fold/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "cordis",
+    "chat",
+    "ui"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}
