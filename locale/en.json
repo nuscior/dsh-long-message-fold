@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Long message fold",
+    "description": "Collapses long user messages in a conversation to a fixed height and shows a small chevron in the bubble's bottom-right corner; click it to expand the full text and click again to fold it back. Display only: the model still receives the whole text. Messages shorter than about 600 characters are untouched."
+  }
+}
